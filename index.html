@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Booking World</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header-top">
+    <div class="header-inner">
+      <div class="brand-row">
+        <div class="brand-logo">Booking<span>.com</span></div>
+        <nav class="site-nav">
+          <a href="#">Hospedagens</a>
+          <a href="#">Voos</a>
+          <a href="#">Aluguel de carros</a>
+          <a href="#">Atrações</a>
+          <a href="#">Táxis (aeroporto)</a>
+        </nav>
+      </div>
+
+      <div class="header-actions">
+        <button class="currency">BRL</button>
+        <a href="#" class="text-button">Anuncie sua propriedade</a>
+        <a href="#" class="secondary-button">Cadastre-se</a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noreferrer noopener" class="social-button">
+          <span>Instagram</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" fill="currentColor">
+            <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5A4.25 4.25 0 0 0 20.5 16.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5Zm8.25 2a1 1 0 1 1 0 2 1 1 0 0 1 0-2ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Z" />
+          </svg>
+        </a>
+        <a href="#" class="primary-button">Login</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="search-panel">
+    <div class="panel-top">
+      <div>
+        <h2>Pesquise seu próximo destino</h2>
+        <p>Encontre as melhores praias e destinos famosos como Grécia, Maldivas e Bora Bora.</p>
+      </div>
+    </div>
+    <div class="search-card">
+      <div class="search-fields">
+        <div class="search-field active">
+          <label>Buscar destinos</label>
+          <input type="text" placeholder="Grécia, Maldivas, Bora Bora" />
+        </div>
+        <div class="search-field">
+          <label>Data de check-in</label>
+          <input type="text" placeholder="Data de check-in" />
+        </div>
+        <div class="search-field">
+          <label>Data de check-out</label>
+          <input type="text" placeholder="Data de check-out" />
+        </div>
+        <div class="search-field">
+          <label>Hóspedes</label>
+          <input type="text" placeholder="2 adultos · 0 criança · 1 cômodo" />
+        </div>
+      </div>
+      <button class="search-button">Pesquisar</button>
+    </div>
+
+    <div class="search-highlights">
+      <article class="dest-card">
+        <img src="grecia.avif" alt="Praia na Grécia" />
+        <div class="dest-card-info">
+          <h3>Grécia</h3>
+          <p>Ilhas azuis e brancas com praias deslumbrantes e vilarejos encantadores.</p>
+        </div>
+      </article>
+      <article class="dest-card">
+        <img src="img/images.jpg" alt="Maldivas com águas turquesa" />
+        <div class="dest-card-info">
+          <h3>Maldivas</h3>
+          <p>Bangalôs sobre o mar, águas turquesa e um cenário perfeito para relaxar.</p>
+        </div>
+      </article>
+      <article class="dest-card">
+        <img src="img/image.png" alt="Machu Picchu" />
+        <div class="dest-card-info">
+          <h3>Machu Picchu</h3>
+          <p>Paisagens incríveis em um dos destinos mais fotogênicos do mundo.</p>
+        </div>
+      </article>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <main class="results-layout">
+    <aside class="sidebar">
+      <div class="breadcrumb">Página Inicial &gt; Brasil &gt; Maranhão &gt; Pesquisar resultados</div>
+      <div class="filter-card">
+        <h3>Filtrar resultados por:</h3>
+        <div class="filter-row"><label><input type="checkbox" /> Hotel</label><span>20</span></div>
+        <div class="filter-row"><label><input type="checkbox" /> Casa de temporada</label><span>9</span></div>
+        <div class="filter-row"><label><input type="checkbox" /> Estacionamento</label><span>36</span></div>
+        <div class="filter-row"><label><input type="checkbox" /> Ar-condicionado</label><span>36</span></div>
+        <div class="filter-row"><label><input type="checkbox" /> 4 estrelas</label><span>1</span></div>
+        <div class="filter-row"><label><input type="checkbox" /> Piscina</label><span>4</span></div>
+        <div class="filter-row"><label><input type="checkbox" /> Restaurante</label><span>3</span></div>
+        <div class="filter-row"><label><input type="checkbox" /> Apartamento</label><span>4</span></div>
+      </div>
+      <div class="smart-filter">
+        <h4>Filtros inteligentes</h4>
+        <p>O que você está procurando?</p>
+        <textarea placeholder="Exemplo: quero uma acomodação com ótimas avaliações e cancelamento grátis"></textarea>
+
+      </div>
+    </aside>
+
+    <section class="results">
+      <div class="results-header">
+        <h2>Destinos de praia imperdíveis</h2>
+        <button class="sort-button">Ordenar por: Mais coloridos</button>
+      </div>
+
+      <article class="hotel-card highlight">
+        <div class="hotel-card-inner">
+          <img src="img/playa-san-blas.webp" alt="Bangalo sobre as águas em Bora Bora" />
+          <div class="hotel-card-body">
+            <div>
+              <h3>Panamá</h3>
+              <p class="hotel-location"> Mar do Caribe</p>
+              <p>As praias do Panamá dividem-se entre o Caribe (famoso por ilhas paradisíacas de mar azul-turquesa e areia branca) e o Pacífico (excelente para surfe e resorts)</p>
+            </div>
+            <div class="hotel-meta">
+              <span class="badge badge-pink">Praia</span>
+              <div class="score">9,8</div>
+              <button class="select-button">Ver fotos</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="hotel-card">
+        <div class="hotel-card-inner">
+          <img src="img/Estados-Unidos-Nova-York-shutterstock_248799484.jpg" alt= />
+          <div class="hotel-card-body">
+            <div>
+              <h3>Estados-Unidos Nova York</h3>
+              <p class="hotel-location">Costa Norte · Aventuras</p>
+              <p>A Times Square é a intersecção comercial e turística mais famosa do mundo, localizada em Midtown Manhattan, em Nova York. Conhecida como o "coração do mundo".</p>
+            </div>
+            <div class="hotel-meta">
+              <span class="badge badge-coral">Praia</span>
+              <div class="score">9,3</div>
+              <button class="select-button">Ver fotos</button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+  <footer>
+<p>Endereço: Av. Newton Bello -  Brasil | CNPJ: 024.243.524/0001-00 | Telefone: (99) 99103-7515</p>
+<p>Desenvolvedor do site: Pâmella </p>>
+</footer>
+   
+</body>
+</html>
